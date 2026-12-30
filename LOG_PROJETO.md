@@ -138,3 +138,6 @@
   em Edge com Playwright. Após ajustar a margem superior, a suíte passou
   novamente. O arquivo de instruções foi removido do índice e o histórico
   anterior ficou em uma branch local separada.
+- **Clone público.** A suíte de publicação executada a partir de um novo
+  clone do GitHub passou nos 60 testes selecionados, com 13 avisos. Os 33
+  testes que usam artefatos das Fases 1 a 4 foram excluídos nesse cenário.
