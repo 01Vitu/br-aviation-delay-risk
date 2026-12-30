@@ -9,8 +9,6 @@ env/
 .nox/
 .ruff_cache/
 .mypy_cache/
-.codex/
-/AGENTS.md
 .streamlit/secrets.toml
 .streamlit/credentials.toml
 /app/.bundle-*

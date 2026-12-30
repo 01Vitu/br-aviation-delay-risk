@@ -16,7 +16,8 @@ def test_setup():
     assert cfg.PROJECT_ROOT == ROOT
     for name in ("README.md", "LOG_PROJETO.md", ".gitignore", "requirements.txt"):
         assert (ROOT / name).read_text(encoding="utf-8").strip()
-    assert "/AGENTS.md" in (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
+    exclusions = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
+    assert {".venv/", ".env", ".streamlit/secrets.toml"}.issubset(exclusions)
     project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
     assert project["project"]["name"] == "br-aviation-delay-risk"
     for package in ("src", "src/ingestion", "src/analytics", "src/modeling",

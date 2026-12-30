@@ -124,7 +124,7 @@
   Os cinco testes de renderização falharam antes de abrir as telas porque
   o AppTest procurou os scripts em `tests/app`. O gate agora usa caminhos
   absolutos para a descoberta e a abertura das telas. Reexecução pendente.
-- **ADR 19 · Reprodução pública.** A Fase 0 verifica a exclusão de `AGENTS.md`
+- **ADR 19 · Reprodução pública.** A Fase 0 verifica as exclusões compartilhadas
   sem exigir instruções privadas no clone. O GitHub Actions verifica o índice,
   a suíte sintética e o gate do pacote da Fase 5. Os gates das Fases 1 a 4
   dependem dos artefatos locais. A captura das telas ocorre na execução manual.
@@ -141,3 +141,6 @@
 - **Clone público.** A suíte de publicação executada a partir de um novo
   clone do GitHub passou nos 60 testes selecionados, com 13 avisos. Os 33
   testes que usam artefatos das Fases 1 a 4 foram excluídos nesse cenário.
+- **Exclusões locais.** As preferências individuais ficam em `.git/info/exclude`
+  e valem apenas neste clone. O CI verifica arquivos versionados que correspondem
+  às regras compartilhadas do projeto.

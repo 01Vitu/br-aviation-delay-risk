@@ -19,8 +19,8 @@ Validação local concluída com 93 testes aprovados e 13 avisos.
 3. Inclua no Git o pacote, o manifesto, as dependências do painel e a configuração
    de tema. Verifique que dados brutos, partições, modelos e instruções locais
    não entraram no commit.
-4. Se `AGENTS.md` já estiver no índice, use `git rm --cached --ignore-unmatch -- AGENTS.md`.
-   Isso mantém a cópia local. Revise também o histórico antes de torná-lo público.
+4. Confira os arquivos ignorados que ainda estão no índice com
+   `git ls-files -ci --exclude-standard`. Revise o histórico antes da publicação.
 5. Após o commit e a validação, crie a tag anotada com
    `git tag -a v1.0.0 -m "Pontualidade aérea no Brasil 2022–2025"`.
    A publicação remota é separada.

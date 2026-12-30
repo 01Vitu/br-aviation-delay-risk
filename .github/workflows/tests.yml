@@ -14,8 +14,8 @@ jobs:
       - name: Conferir arquivos versionados
         run: |
           git ls-files --error-unmatch app/data/bundle_manifest.json
-          if git ls-files --error-unmatch AGENTS.md >/dev/null 2>&1; then
-            echo "::error::Remova AGENTS.md do índice do Git."
+          if [ -n "$(git ls-files -ci --exclude-standard)" ]; then
+            echo "::error::Há arquivos ignorados no índice do Git."
             exit 1
           fi
       - uses: actions/setup-python@v5
