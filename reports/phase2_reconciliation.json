@@ -1,0 +1,41 @@
+{
+  "vra": {
+    "total_flights": 3048793,
+    "valid_arr_flights": 2966464,
+    "cancelled_flights": 80928
+  },
+  "totals": {
+    "kpi_overview": {
+      "total_flights": 3048793,
+      "valid_arr_flights": 2966464,
+      "cancelled_flights": 80928
+    },
+    "kpi_monthly": {
+      "total_flights": 3048793,
+      "valid_arr_flights": 2966464,
+      "cancelled_flights": 80928
+    },
+    "kpi_by_airline": {
+      "total_flights": 3048793,
+      "valid_arr_flights": 2966464,
+      "cancelled_flights": 80928
+    },
+    "kpi_by_origin": {
+      "total_flights": 3048793,
+      "valid_arr_flights": 2966464,
+      "cancelled_flights": 80928
+    },
+    "kpi_by_route": {
+      "total_flights": 3048793,
+      "valid_arr_flights": 2966464,
+      "cancelled_flights": 80928
+    }
+  },
+  "weather": {
+    "total_flights": 2272069,
+    "matched_flights": 2272069,
+    "unmatched_flights": 0,
+    "coverage": 1.0
+  },
+  "errors": []
+}

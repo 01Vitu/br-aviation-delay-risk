@@ -1,0 +1,1370 @@
+{
+  "files": [
+    {
+      "file": "VRA_2022_01.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 73343
+    },
+    {
+      "file": "VRA_2022_02.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 58040
+    },
+    {
+      "file": "VRA_2022_03.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 67637
+    },
+    {
+      "file": "VRA_2022_04.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 65969
+    },
+    {
+      "file": "VRA_2022_05.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 72273
+    },
+    {
+      "file": "VRA_2022_06.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 68623
+    },
+    {
+      "file": "VRA_2022_07.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 78604
+    },
+    {
+      "file": "VRA_2022_08.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 75532
+    },
+    {
+      "file": "VRA_2022_09.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 73759
+    },
+    {
+      "file": "VRA_2022_10.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 77937
+    },
+    {
+      "file": "VRA_2022_11.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 78413
+    },
+    {
+      "file": "VRA_2022_12.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 84814
+    },
+    {
+      "file": "VRA_2023_01.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 87565
+    },
+    {
+      "file": "VRA_2023_02.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 73595
+    },
+    {
+      "file": "VRA_2023_03.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 82142
+    },
+    {
+      "file": "VRA_2023_04.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 77348
+    },
+    {
+      "file": "VRA_2023_05.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 81589
+    },
+    {
+      "file": "VRA_2023_06.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 79598
+    },
+    {
+      "file": "VRA_2023_07.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 87023
+    },
+    {
+      "file": "VRA_2023_08.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 85165
+    },
+    {
+      "file": "VRA_2023_09.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 80512
+    },
+    {
+      "file": "VRA_2023_10.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 82512
+    },
+    {
+      "file": "VRA_2023_11.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 78870
+    },
+    {
+      "file": "VRA_2023_12.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 83445
+    },
+    {
+      "file": "VRA_2024_01.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 86559
+    },
+    {
+      "file": "VRA_2024_02.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 77121
+    },
+    {
+      "file": "VRA_2024_03.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 81432
+    },
+    {
+      "file": "VRA_2024_04.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 80640
+    },
+    {
+      "file": "VRA_2024_05.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 78816
+    },
+    {
+      "file": "VRA_2024_06.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 77981
+    },
+    {
+      "file": "VRA_2024_07.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 87683
+    },
+    {
+      "file": "VRA_2024_08.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 85310
+    },
+    {
+      "file": "VRA_2024_09.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 81382
+    },
+    {
+      "file": "VRA_2024_10.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 84232
+    },
+    {
+      "file": "VRA_2024_11.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 79949
+    },
+    {
+      "file": "VRA_2024_12.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 85919
+    },
+    {
+      "file": "VRA_2025_01.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 89674
+    },
+    {
+      "file": "VRA_2025_02.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 79004
+    },
+    {
+      "file": "VRA_2025_03.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 82092
+    },
+    {
+      "file": "VRA_2025_04.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 80741
+    },
+    {
+      "file": "VRA_2025_05.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 82674
+    },
+    {
+      "file": "VRA_2025_06.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 80995
+    },
+    {
+      "file": "VRA_2025_07.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 87746
+    },
+    {
+      "file": "VRA_2025_08.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 84586
+    },
+    {
+      "file": "VRA_2025_09.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 82161
+    },
+    {
+      "file": "VRA_2025_10.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 85712
+    },
+    {
+      "file": "VRA_2025_11.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 82194
+    },
+    {
+      "file": "VRA_2025_12.csv",
+      "extra_headers": [
+        "siglaicaoempresaaerea",
+        "codeshare"
+      ],
+      "rows": 88534
+    }
+  ],
+  "annual": [
+    {
+      "year": 2022,
+      "raw_rows": 874927,
+      "domestic": 738972,
+      "filtered": 716137,
+      "fallback_rows": 29652,
+      "bad_scheduled_dep": 0,
+      "bad_actual_dep": 0,
+      "bad_scheduled_arr": 0,
+      "bad_actual_arr": 0,
+      "outside_period": false,
+      "final_rows": 716136,
+      "duplicates_removed": 1
+    },
+    {
+      "year": 2023,
+      "raw_rows": 979361,
+      "domestic": 800291,
+      "filtered": 775884,
+      "fallback_rows": 33102,
+      "bad_scheduled_dep": 0,
+      "bad_actual_dep": 0,
+      "bad_scheduled_arr": 0,
+      "bad_actual_arr": 0,
+      "outside_period": false,
+      "final_rows": 775872,
+      "duplicates_removed": 12
+    },
+    {
+      "year": 2024,
+      "raw_rows": 987031,
+      "domestic": 796011,
+      "filtered": 773482,
+      "fallback_rows": 30942,
+      "bad_scheduled_dep": 0,
+      "bad_actual_dep": 0,
+      "bad_scheduled_arr": 0,
+      "bad_actual_arr": 0,
+      "outside_period": false,
+      "final_rows": 773481,
+      "duplicates_removed": 1
+    },
+    {
+      "year": 2025,
+      "raw_rows": 1006104,
+      "domestic": 805216,
+      "filtered": 783306,
+      "fallback_rows": 28498,
+      "bad_scheduled_dep": 0,
+      "bad_actual_dep": 0,
+      "bad_scheduled_arr": 0,
+      "bad_actual_arr": 0,
+      "outside_period": false,
+      "final_rows": 783304,
+      "duplicates_removed": 2
+    },
+    {
+      "year": 2026,
+      "raw_rows": 22,
+      "domestic": 1,
+      "filtered": 1,
+      "fallback_rows": 0,
+      "bad_scheduled_dep": 0,
+      "bad_actual_dep": 0,
+      "bad_scheduled_arr": 0,
+      "bad_actual_arr": 0,
+      "outside_period": true,
+      "final_rows": 0,
+      "duplicates_removed": 0
+    }
+  ],
+  "distributions": {
+    "line_type_code": [
+      {
+        "year": 2022,
+        "observed": "C",
+        "n": 21893
+      },
+      {
+        "year": 2022,
+        "observed": "G",
+        "n": 23802
+      },
+      {
+        "year": 2022,
+        "observed": "I",
+        "n": 90258
+      },
+      {
+        "year": 2022,
+        "observed": "N",
+        "n": 738972
+      },
+      {
+        "year": 2022,
+        "observed": null,
+        "n": 2
+      },
+      {
+        "year": 2023,
+        "observed": "C",
+        "n": 24044
+      },
+      {
+        "year": 2023,
+        "observed": "G",
+        "n": 28855
+      },
+      {
+        "year": 2023,
+        "observed": "I",
+        "n": 126171
+      },
+      {
+        "year": 2023,
+        "observed": "N",
+        "n": 800291
+      },
+      {
+        "year": 2024,
+        "observed": "C",
+        "n": 22816
+      },
+      {
+        "year": 2024,
+        "observed": "G",
+        "n": 24719
+      },
+      {
+        "year": 2024,
+        "observed": "I",
+        "n": 143484
+      },
+      {
+        "year": 2024,
+        "observed": "N",
+        "n": 796011
+      },
+      {
+        "year": 2024,
+        "observed": null,
+        "n": 1
+      },
+      {
+        "year": 2025,
+        "observed": "C",
+        "n": 15258
+      },
+      {
+        "year": 2025,
+        "observed": "G",
+        "n": 21462
+      },
+      {
+        "year": 2025,
+        "observed": "I",
+        "n": 163708
+      },
+      {
+        "year": 2025,
+        "observed": "N",
+        "n": 805216
+      },
+      {
+        "year": 2025,
+        "observed": null,
+        "n": 460
+      },
+      {
+        "year": 2026,
+        "observed": "C",
+        "n": 1
+      },
+      {
+        "year": 2026,
+        "observed": "G",
+        "n": 13
+      },
+      {
+        "year": 2026,
+        "observed": "I",
+        "n": 7
+      },
+      {
+        "year": 2026,
+        "observed": "N",
+        "n": 1
+      }
+    ],
+    "di_code": [
+      {
+        "year": 2022,
+        "observed": "0",
+        "n": 836205
+      },
+      {
+        "year": 2022,
+        "observed": "1",
+        "n": 4061
+      },
+      {
+        "year": 2022,
+        "observed": "2",
+        "n": 13214
+      },
+      {
+        "year": 2022,
+        "observed": "3",
+        "n": 3352
+      },
+      {
+        "year": 2022,
+        "observed": "4",
+        "n": 3552
+      },
+      {
+        "year": 2022,
+        "observed": "6",
+        "n": 5504
+      },
+      {
+        "year": 2022,
+        "observed": "7",
+        "n": 4175
+      },
+      {
+        "year": 2022,
+        "observed": "9",
+        "n": 3737
+      },
+      {
+        "year": 2022,
+        "observed": "D",
+        "n": 849
+      },
+      {
+        "year": 2022,
+        "observed": "E",
+        "n": 278
+      },
+      {
+        "year": 2023,
+        "observed": "0",
+        "n": 938331
+      },
+      {
+        "year": 2023,
+        "observed": "1",
+        "n": 4778
+      },
+      {
+        "year": 2023,
+        "observed": "2",
+        "n": 14626
+      },
+      {
+        "year": 2023,
+        "observed": "3",
+        "n": 3714
+      },
+      {
+        "year": 2023,
+        "observed": "4",
+        "n": 3816
+      },
+      {
+        "year": 2023,
+        "observed": "6",
+        "n": 5714
+      },
+      {
+        "year": 2023,
+        "observed": "7",
+        "n": 3190
+      },
+      {
+        "year": 2023,
+        "observed": "9",
+        "n": 4006
+      },
+      {
+        "year": 2023,
+        "observed": "D",
+        "n": 913
+      },
+      {
+        "year": 2023,
+        "observed": "E",
+        "n": 273
+      },
+      {
+        "year": 2024,
+        "observed": "0",
+        "n": 948598
+      },
+      {
+        "year": 2024,
+        "observed": "1",
+        "n": 5764
+      },
+      {
+        "year": 2024,
+        "observed": "2",
+        "n": 11723
+      },
+      {
+        "year": 2024,
+        "observed": "3",
+        "n": 3832
+      },
+      {
+        "year": 2024,
+        "observed": "4",
+        "n": 2993
+      },
+      {
+        "year": 2024,
+        "observed": "6",
+        "n": 5803
+      },
+      {
+        "year": 2024,
+        "observed": "7",
+        "n": 2726
+      },
+      {
+        "year": 2024,
+        "observed": "9",
+        "n": 4435
+      },
+      {
+        "year": 2024,
+        "observed": "D",
+        "n": 912
+      },
+      {
+        "year": 2024,
+        "observed": "E",
+        "n": 245
+      },
+      {
+        "year": 2025,
+        "observed": "0",
+        "n": 968925
+      },
+      {
+        "year": 2025,
+        "observed": "1",
+        "n": 3749
+      },
+      {
+        "year": 2025,
+        "observed": "2",
+        "n": 8404
+      },
+      {
+        "year": 2025,
+        "observed": "3",
+        "n": 4306
+      },
+      {
+        "year": 2025,
+        "observed": "4",
+        "n": 5948
+      },
+      {
+        "year": 2025,
+        "observed": "6",
+        "n": 5650
+      },
+      {
+        "year": 2025,
+        "observed": "7",
+        "n": 3862
+      },
+      {
+        "year": 2025,
+        "observed": "9",
+        "n": 4281
+      },
+      {
+        "year": 2025,
+        "observed": "D",
+        "n": 804
+      },
+      {
+        "year": 2025,
+        "observed": "E",
+        "n": 175
+      },
+      {
+        "year": 2026,
+        "observed": "0",
+        "n": 22
+      }
+    ],
+    "flight_status": [
+      {
+        "year": 2022,
+        "observed": "CANCELADO",
+        "n": 33335
+      },
+      {
+        "year": 2022,
+        "observed": "REALIZADO",
+        "n": 841592
+      },
+      {
+        "year": 2023,
+        "observed": "CANCELADO",
+        "n": 50155
+      },
+      {
+        "year": 2023,
+        "observed": "REALIZADO",
+        "n": 929206
+      },
+      {
+        "year": 2024,
+        "observed": "CANCELADO",
+        "n": 41781
+      },
+      {
+        "year": 2024,
+        "observed": "REALIZADO",
+        "n": 945250
+      },
+      {
+        "year": 2025,
+        "observed": "CANCELADO",
+        "n": 27629
+      },
+      {
+        "year": 2025,
+        "observed": "REALIZADO",
+        "n": 978475
+      },
+      {
+        "year": 2026,
+        "observed": "CANCELADO",
+        "n": 11
+      },
+      {
+        "year": 2026,
+        "observed": "REALIZADO",
+        "n": 11
+      }
+    ]
+  },
+  "raw_files_present": 48,
+  "file_count": 48,
+  "filters": {
+    "line_type_code": [
+      "N"
+    ],
+    "di_code": [
+      "0"
+    ]
+  },
+  "review_values": {
+    "line_type_code": [
+      "C",
+      "G",
+      "I",
+      "None"
+    ],
+    "di_code": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6",
+      "7",
+      "9",
+      "D",
+      "E"
+    ],
+    "flight_status": []
+  },
+  "months": [
+    202201,
+    202202,
+    202203,
+    202204,
+    202205,
+    202206,
+    202207,
+    202208,
+    202209,
+    202210,
+    202211,
+    202212,
+    202301,
+    202302,
+    202303,
+    202304,
+    202305,
+    202306,
+    202307,
+    202308,
+    202309,
+    202310,
+    202311,
+    202312,
+    202401,
+    202402,
+    202403,
+    202404,
+    202405,
+    202406,
+    202407,
+    202408,
+    202409,
+    202410,
+    202411,
+    202412,
+    202501,
+    202502,
+    202503,
+    202504,
+    202505,
+    202506,
+    202507,
+    202508,
+    202509,
+    202510,
+    202511,
+    202512
+  ],
+  "duplicates_final": 0,
+  "null_rates": {
+    "airline_icao": 0.0,
+    "flight_number": 0.0,
+    "di_code": 0.0,
+    "line_type_code": 0.0,
+    "aircraft_icao": 0.0,
+    "seats": 0.0,
+    "origin_icao": 0.0,
+    "scheduled_dep": 0.0,
+    "actual_dep": 0.026544275062295144,
+    "dest_icao": 0.0,
+    "scheduled_arr": 0.0,
+    "actual_arr": 0.026544275062295144,
+    "flight_status": 0.0,
+    "justification_code": 1.0,
+    "departure_status": 0.026544275062295144,
+    "arrival_status": 0.026544275062295144,
+    "reference": 0.0,
+    "airline_name": 1.0,
+    "origin_name": 0.0,
+    "dest_name": 0.0,
+    "authorization_code": 1.0
+  },
+  "delays": [
+    {
+      "year": 2022,
+      "rows_found": 716136,
+      "invalid_dep": 428,
+      "invalid_arr": 434
+    },
+    {
+      "year": 2023,
+      "rows_found": 775872,
+      "invalid_dep": 447,
+      "invalid_arr": 445
+    },
+    {
+      "year": 2024,
+      "rows_found": 773481,
+      "invalid_dep": 142,
+      "invalid_arr": 141
+    },
+    {
+      "year": 2025,
+      "rows_found": 783304,
+      "invalid_dep": 381,
+      "invalid_arr": 381
+    }
+  ],
+  "hubs": [
+    {
+      "hub_rank": 1,
+      "icao_code": "SBGR",
+      "airport_name": "Guarulhos - Governador André Franco Montoro",
+      "municipality": "GUARULHOS",
+      "uf": "São Paulo",
+      "latitude": -23.435556,
+      "longitude": -46.473056,
+      "train_departures_2022_2023": 168584
+    },
+    {
+      "hub_rank": 2,
+      "icao_code": "SBSP",
+      "airport_name": "São Paulo/Congonhas - Deputado Freitas Nobre",
+      "municipality": "SÃO PAULO",
+      "uf": "São Paulo",
+      "latitude": -23.626111,
+      "longitude": -46.656389,
+      "train_departures_2022_2023": 163085
+    },
+    {
+      "hub_rank": 3,
+      "icao_code": "SBKP",
+      "airport_name": "Viracopos",
+      "municipality": "CAMPINAS",
+      "uf": "São Paulo",
+      "latitude": -23.006944,
+      "longitude": -47.134444,
+      "train_departures_2022_2023": 105251
+    },
+    {
+      "hub_rank": 4,
+      "icao_code": "SBRJ",
+      "airport_name": "Santos Dumont",
+      "municipality": "RIO DE JANEIRO",
+      "uf": "Rio de Janeiro",
+      "latitude": -22.91,
+      "longitude": -43.1625,
+      "train_departures_2022_2023": 99836
+    },
+    {
+      "hub_rank": 5,
+      "icao_code": "SBBR",
+      "airport_name": "Presidente Juscelino Kubitschek",
+      "municipality": "BRASÍLIA",
+      "uf": "Distrito Federal",
+      "latitude": -15.871111,
+      "longitude": -47.918611,
+      "train_departures_2022_2023": 98352
+    },
+    {
+      "hub_rank": 6,
+      "icao_code": "SBCF",
+      "airport_name": "Tancredo Neves",
+      "municipality": "CONFINS",
+      "uf": "Minas Gerais",
+      "latitude": -19.624444,
+      "longitude": -43.971944,
+      "train_departures_2022_2023": 86778
+    },
+    {
+      "hub_rank": 7,
+      "icao_code": "SBRF",
+      "airport_name": "AEROPORTO INTERNACIONAL RECIFE/GUARARAPES - GILBERTO FREYRE",
+      "municipality": "RECIFE",
+      "uf": "Pernambuco",
+      "latitude": -8.1263889,
+      "longitude": -34.922778,
+      "train_departures_2022_2023": 69598
+    },
+    {
+      "hub_rank": 8,
+      "icao_code": "SBPA",
+      "airport_name": "Salgado Filho",
+      "municipality": "PORTO ALEGRE",
+      "uf": "Rio Grande do Sul",
+      "latitude": -29.994722,
+      "longitude": -51.171111,
+      "train_departures_2022_2023": 52685
+    },
+    {
+      "hub_rank": 9,
+      "icao_code": "SBSV",
+      "airport_name": "DEPUTADO LUÍS EDUARDO MAGALHÃES",
+      "municipality": "SALVADOR",
+      "uf": "Bahia",
+      "latitude": -12.908611,
+      "longitude": -38.3225,
+      "train_departures_2022_2023": 50168
+    },
+    {
+      "hub_rank": 10,
+      "icao_code": "SBCT",
+      "airport_name": "Afonso Pena",
+      "municipality": "CURITIBA",
+      "uf": "Paraná",
+      "latitude": -25.531667,
+      "longitude": -49.176111,
+      "train_departures_2022_2023": 47257
+    },
+    {
+      "hub_rank": 11,
+      "icao_code": "SBFZ",
+      "airport_name": "Pinto Martins",
+      "municipality": "FORTALEZA",
+      "uf": "Ceará",
+      "latitude": -3.7758333,
+      "longitude": -38.532222,
+      "train_departures_2022_2023": 36594
+    },
+    {
+      "hub_rank": 12,
+      "icao_code": "SBBE",
+      "airport_name": "INTERNACIONAL DE BELÉM/VAL DE CANS/JÚLIO CEZAR RIBEIRO",
+      "municipality": "BELÉM",
+      "uf": "Pará",
+      "latitude": -1.3847222,
+      "longitude": -48.478889,
+      "train_departures_2022_2023": 26440
+    },
+    {
+      "hub_rank": 13,
+      "icao_code": "SBGO",
+      "airport_name": "Santa Genoveva",
+      "municipality": "GOIÂNIA",
+      "uf": "Goiás",
+      "latitude": -16.6325,
+      "longitude": -49.221111,
+      "train_departures_2022_2023": 25301
+    },
+    {
+      "hub_rank": 14,
+      "icao_code": "SBFL",
+      "airport_name": "Hercílio Luz",
+      "municipality": "FLORIANÓPOLIS",
+      "uf": "Santa Catarina",
+      "latitude": -27.670278,
+      "longitude": -48.5525,
+      "train_departures_2022_2023": 25039
+    },
+    {
+      "hub_rank": 15,
+      "icao_code": "SBGL",
+      "airport_name": "RIO DE JANEIRO/GALEÃO - ANTÔNIO CARLOS JOBIM",
+      "municipality": "RIO DE JANEIRO",
+      "uf": "Rio de Janeiro",
+      "latitude": -22.81,
+      "longitude": -43.250556,
+      "train_departures_2022_2023": 25025
+    }
+  ],
+  "ranking_matches_train": true,
+  "weather": {
+    "hourly": [
+      {
+        "icao_code": "SBBE",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBBR",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBCF",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBCT",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBFL",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBFZ",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBGL",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBGO",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBGR",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBKP",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBPA",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBRF",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBRJ",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBSP",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      },
+      {
+        "icao_code": "SBSV",
+        "expected_hours": 35064,
+        "hours": 35064,
+        "distinct_hours": 35064,
+        "invalid_hours": 0,
+        "first_hour": "2022-01-01 00:00:00",
+        "last_hour": "2025-12-31 23:00:00",
+        "null_temperature_2m": 0,
+        "null_relative_humidity_2m": 0,
+        "null_precipitation": 0,
+        "null_surface_pressure": 0,
+        "null_cloud_cover": 0,
+        "null_wind_speed_10m": 0,
+        "null_wind_gusts_10m": 0
+      }
+    ],
+    "join": {
+      "flights": 2272069,
+      "matched": 2272069,
+      "coverage": 1.0
+    }
+  }
+}

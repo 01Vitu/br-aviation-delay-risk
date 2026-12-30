@@ -1,0 +1,3 @@
+# Preservar os bytes verificados pelo manifesto em Windows e Linux.
+app/data/** -text
+app/data/**/*.json whitespace=cr-at-eol

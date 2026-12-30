@@ -1,0 +1,1 @@
+"""Painel de pontualidade aérea."""

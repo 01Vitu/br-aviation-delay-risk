@@ -1,0 +1,153 @@
+{
+  "version": "1.0.0",
+  "created_utc": "2026-12-30T19:01:16.796318+00:00",
+  "files": {
+    "dim_hubs_top15.parquet": {
+      "bytes": 2383,
+      "rows": 15,
+      "sha256": "d225e87ef1eee1d7eaec803f9e1c37eee4bfa15ff80c90f079d738e25c23679b"
+    },
+    "analytics/kpi_overview.parquet": {
+      "bytes": 2997,
+      "rows": 5,
+      "sha256": "0a012917718e9025f1ba4b7898bfda36a54060b3f0ba0a17b87801e6637a8b9a"
+    },
+    "analytics/kpi_monthly.parquet": {
+      "bytes": 6890,
+      "rows": 48,
+      "sha256": "38aa61784d7e4eae62769bdc8a3146c706db338ef1af6ab05644f82cb705f5d1"
+    },
+    "analytics/kpi_by_airline.parquet": {
+      "bytes": 3949,
+      "rows": 12,
+      "sha256": "46ebc03f0d7f564cf6eb4421acfd01bb80f709a91636d4dab9f8ac98ec5614a3"
+    },
+    "analytics/kpi_by_origin.parquet": {
+      "bytes": 20482,
+      "rows": 198,
+      "sha256": "c6de119cd5575d94813ca3e8b1433040d31269c3e909e4f53d3182e3e57cf2c8"
+    },
+    "analytics/kpi_by_route.parquet": {
+      "bytes": 97924,
+      "rows": 1549,
+      "sha256": "c51245cbf9d6e2ddffa4234f811ea669032c952eab356ab6b231c80523a8707b"
+    },
+    "analytics/cascade_by_hour.parquet": {
+      "bytes": 5234,
+      "rows": 24,
+      "sha256": "8f81e9270c54d6443cf385f416e0cd420431c0d66a1ab084da170a86c1176d87"
+    },
+    "analytics/cascade_by_wave.parquet": {
+      "bytes": 5766,
+      "rows": 30,
+      "sha256": "754376c4bf99c9b079cfa4c78a59242dff6e621e017313550c9a7f3f55b58669"
+    },
+    "analytics/cascade_top15_hubs.parquet": {
+      "bytes": 34822,
+      "rows": 432,
+      "sha256": "508573f697dc59ba3654f980fa56ba7e448b13f56f20151d4e45bd1c96755530"
+    },
+    "analytics/kpi_by_calendar_segment.parquet": {
+      "bytes": 6177,
+      "rows": 31,
+      "sha256": "fcb2c4b5521b3f815c040ea85e37c0efa2531601387b2afff7ece22435993afb"
+    },
+    "analytics/weather_impact_overall.parquet": {
+      "bytes": 4335,
+      "rows": 10,
+      "sha256": "2550af0b2dd5789547d4ba9f23569e6691c0bc330ccb903dd2d6f06ec6733eec"
+    },
+    "analytics/weather_impact_by_hub.parquet": {
+      "bytes": 10860,
+      "rows": 90,
+      "sha256": "6144282ef5bd2ca2c43b32be584589607f2c4850d88ea0b4eebfa1d5606dfc04"
+    },
+    "analytics/weather_join_audit.parquet": {
+      "bytes": 2951,
+      "rows": 1,
+      "sha256": "c79f12398a73cd207688bb9917084dbcd1ec7db00fb707e804d5251122b797d4"
+    },
+    "analytics/routes_chronic_vs_unstable.parquet": {
+      "bytes": 71047,
+      "rows": 891,
+      "sha256": "10b113ed46b80e5a53f0101f738638a037137dff503048a1777c0dbc4a8997ba"
+    },
+    "analytics/dim_calendar_br.parquet": {
+      "bytes": 6684,
+      "rows": 1461,
+      "sha256": "8e38e1fd376cfc3301f0e0685e6288e2badd868509a980d288dfbf846bffd1e2"
+    },
+    "modeling/model_comparison.parquet": {
+      "bytes": 7582,
+      "rows": 12,
+      "sha256": "8f1e272b77acaf83edfd80764b14145af6e32401bbae3b12afcf9bcd20f03d91"
+    },
+    "modeling/calibration_curves.parquet": {
+      "bytes": 6799,
+      "rows": 120,
+      "sha256": "7a0573f2f78252b5fab37ab6c5ba6c2b8f7511857b198291ceec72e6521e4b3f"
+    },
+    "modeling/error_by_hub_2025.parquet": {
+      "bytes": 8262,
+      "rows": 30,
+      "sha256": "ac6e8a43dcab95001633c12adc568b75611b299f1e825cf73908af813a00a3e0"
+    },
+    "modeling/error_by_airline_2025.parquet": {
+      "bytes": 7375,
+      "rows": 16,
+      "sha256": "5b2c1aa7ed2f08adb29df6506a449bdd53d9168694d66e10972faf4eb07d43a1"
+    },
+    "modeling/drift_quarterly_2025.parquet": {
+      "bytes": 7734,
+      "rows": 4,
+      "sha256": "caec33a4772c19235cacaad8f4d9cdb693c059998067af8758db4bf35b1bdaef"
+    },
+    "modeling/simulator_scenarios.parquet": {
+      "bytes": 25393,
+      "rows": 471,
+      "sha256": "dd713be604161eb12ca6a966f0ade0941426f9461cce5a8f97730bf191678806"
+    },
+    "modeling/cost_policy_grid.parquet": {
+      "bytes": 13580,
+      "rows": 744,
+      "sha256": "7392df831e173e8f23747ab56326a1130059fb1f1f600cec45ecc860ac47c897"
+    },
+    "modeling/shap_global_importance.parquet": {
+      "bytes": 6114,
+      "rows": 65,
+      "sha256": "0afecf1031ce0fb7e154ea7f4ca15fbc2bf004db219be46066039c666effb284"
+    },
+    "modeling/shap_local_examples.parquet": {
+      "bytes": 21035,
+      "rows": 4,
+      "sha256": "17246065824943167c9a6f99729689999e87e14e0d838659008b06c2874cce97"
+    },
+    "modeling/feature_schema.json": {
+      "bytes": 6827,
+      "rows": null,
+      "sha256": "ac6d680bce1b21e3535814e0d24ae51324030ac482b034fd10c0e62e2b8ab1fd"
+    },
+    "reports/data_quality_report.json": {
+      "bytes": 29220,
+      "rows": null,
+      "sha256": "261aba423eb331a75714661c0965d7d0bbcd371712348b656049b3bb5e895654"
+    },
+    "reports/phase2_stats_summary.json": {
+      "bytes": 6609,
+      "rows": null,
+      "sha256": "f1e84805e61aaae9fa71dbffffb78f6bc8e51821ccec66b9c3c6e9122b488b46"
+    },
+    "reports/phase3_feature_audit.json": {
+      "bytes": 10650,
+      "rows": null,
+      "sha256": "be30ea0180ce1c7b009a0687953b4372042ad623b79820ca609b2cf7b41eb804"
+    },
+    "reports/model_metrics.json": {
+      "bytes": 78018,
+      "rows": null,
+      "sha256": "7c603e8e3785d2be6a35c1861e977ed91556811e45d46d99b458006b5d373014"
+    }
+  },
+  "total_bytes": 522883,
+  "total_mb": 0.522883
+}

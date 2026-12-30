@@ -1,0 +1,9 @@
+-r requirements.txt
+-r requirements-app.txt
+scipy
+statsmodels
+matplotlib
+scikit-learn
+lightgbm
+shap
+joblib
